@@ -9,3 +9,4 @@ So imagine, you have **Observable\<FireStates\>**, where **FireStates** is thoug
      Res :--------------------------D  
 
 Diagramm:
+![](https://drive.google.com/file/d/1H6I8PwrVjootBIRWSEl2E2S9JWDEhaQr/view)
